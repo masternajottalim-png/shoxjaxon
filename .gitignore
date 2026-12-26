@@ -1,0 +1,13 @@
+# Maxfiy: bot tokeni
+.env
+.env.*
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Bot ishlaganda yaratiladigan fayllar
+bot.log*
+kesh.json
+kesh.tmp
